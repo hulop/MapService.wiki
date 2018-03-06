@@ -14,7 +14,7 @@
 # for Conversation
 |Key|Type|Description|Default|
 |---|---|---|---|
-|CONV_API_KEY|String|API key for conversation service|
+|CONV_API_KEY|String|API key|
 |CONV_MAP_APIKEY|String|auditor API key of MapService|
 |CONV_MAP_SERVICE|URL|URL of MapService|
 |CONV_WATSON_PASSWORD|String|password of Watson Conversation Service|
