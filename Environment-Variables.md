@@ -26,7 +26,7 @@
 |Key|Type|Description|Default|
 |---|---|---|---|
 |HULOP_DO_NOT_USE_SAVED_CENTER|Bool|do not restore last map location|false|
-|HULOP_INITIAL_LOCATION|JSON object|lat,lng,floor|
+|HULOP_INITIAL_LOCATION|JSON object|lat,lng,floor|COREDO Muromachi|
 |HULOP_INITIAL_ROTATION_MODE|Number|0:North-up, 1:Head-up, 2:Route-up|1|
 |HULOP_MAX_RADIUS|Number|max radius for loading route data|500|
 |HULOP_DEFAULT_SHOW_LABELS_ZOOMLEVEL|Number|show facility name when map zoom level >= level|
