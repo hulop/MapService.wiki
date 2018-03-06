@@ -12,8 +12,8 @@
 |SUPPORT_QUESTION|Bool|question is supported at initial use|false|
 
 # for Conversation
-|Key|Type|Description|
-|---|---|---|
+|Key|Type|Description|Default|
+|---|---|---|---|
 |CONV_API_KEY|String|API key for conversation service|
 |CONV_MAP_APIKEY|String|auditor API key of MapService|
 |CONV_MAP_SERVICE|URL|URL of MapService|
@@ -23,12 +23,12 @@
 |CONV_WATSON_WORKSPACE_JA|String|Japanese workspace id of Watson Conversation Service|
 
 # for Javascript
-|Key|Type|Description|
-|---|---|---|
-|HULOP_DO_NOT_USE_SAVED_CENTER|Bool|do not restore last map location|
+|Key|Type|Description|Default|
+|---|---|---|---|
+|HULOP_DO_NOT_USE_SAVED_CENTER|Bool|do not restore last map location|false|
 |HULOP_INITIAL_LOCATION|JSON object|lat,lng,floor|
-|HULOP_INITIAL_ROTATION_MODE|Number|0:North-up, 1:Head-up, 2:Route-up|
-|HULOP_MAX_RADIUS|Number|max radius for loading route data|
+|HULOP_INITIAL_ROTATION_MODE|Number|0:North-up, 1:Head-up, 2:Route-up|1|
+|HULOP_MAX_RADIUS|Number|max radius for loading route data|500|
 |HULOP_DEFAULT_SHOW_LABELS_ZOOMLEVEL|Number|show facility name when map zoom level >= level|
 |HULOP_TILE_ATTR|HTML|Attribution for the tile|
 |HULOP_TILE_SERVER|URL|Tile url pattern|
