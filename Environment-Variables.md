@@ -1,24 +1,24 @@
 # for Server behavior
 |Key|Type|Description|
 |---|---|---|
-|AUDITOR_API_KEY|String||
-|EDITOR_API_KEY|String||
+|AUDITOR_API_KEY|String|API key for logging API|
+|EDITOR_API_KEY|String|API key for map edit API|
 |ENABLE_MAP_ACCESS|String|admin,auditor,editor|
-|ELEVATOR_WEIGHT|Number||
-|HULOP_NAVI_DB|String||
-|SUPPORT_AGREEMENT|Bool||
-|SUPPORT_QUESTION|Bool||
+|ELEVATOR_WEIGHT|Number|weight for elavator route|
+|HULOP_NAVI_DB|String|db name for MongoDB|
+|SUPPORT_AGREEMENT|Bool|agreement is supported at initial use|
+|SUPPORT_QUESTION|Bool|question is supported at initial use|
 
 # for Conversation
 |Key|Type|Description|
 |---|---|---|
-|CONV_API_KEY|String||
-|CONV_MAP_APIKEY|String||
-|CONV_MAP_SERVICE|URL||
-|CONV_WATSON_PASSWORD|String||
-|CONV_WATSON_USERNAME|String||
-|CONV_WATSON_WORKSPACE_EN|String||
-|CONV_WATSON_WORKSPACE_JA|String||
+|CONV_API_KEY|String|API key for conversation service|
+|CONV_MAP_APIKEY|String|auditor API key of MapService|
+|CONV_MAP_SERVICE|URL|URL of MapService|
+|CONV_WATSON_PASSWORD|String|password of Watson Conversation Service|
+|CONV_WATSON_USERNAME|String|user name of Watson Conversation Service|
+|CONV_WATSON_WORKSPACE_EN|String|English workspace id of Watson Conversation Service|
+|CONV_WATSON_WORKSPACE_JA|String|Japanese workspace id of Watson Conversation Service|
 
 # for Javascript
 |Key|Type|Description|
