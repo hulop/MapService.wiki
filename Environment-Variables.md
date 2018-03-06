@@ -23,11 +23,11 @@
 # for Javascript
 |Key|Type|Description|
 |---|---|---|
-|HULOP_DO_NOT_USE_SAVED_CENTER|Bool||
+|HULOP_DO_NOT_USE_SAVED_CENTER|Bool|do not restore last map location|
 |HULOP_INITIAL_LOCATION|JSON object|lat,lng,floor|
 |HULOP_INITIAL_ROTATION_MODE|Number|0:North-up, 1:Head-up, 2:Route-up|
-|HULOP_MAX_RADIUS|Number|meters|
-|HULOP_DEFAULT_SHOW_LABELS_ZOOMLEVEL|Number||
+|HULOP_MAX_RADIUS|Number|max radius for loading route data|
+|HULOP_DEFAULT_SHOW_LABELS_ZOOMLEVEL|Number|show facility name when map zoom level >= level|
 |HULOP_TILE_ATTR|HTML|Attribution for the tile|
 |HULOP_TILE_SERVER|URL|Tile url pattern|
 
