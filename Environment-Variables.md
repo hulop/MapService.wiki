@@ -1,13 +1,15 @@
 # for Server behavior
-|Key|Type|Description|
-|---|---|---|
+|Key|Type|Description|Default|
+|---|---|---|---|
 |AUDITOR_API_KEY|String|API key for logging API|
 |EDITOR_API_KEY|String|API key for map edit API|
 |ENABLE_MAP_ACCESS|String|admin,auditor,editor|
-|ELEVATOR_WEIGHT|Number|weight for elavator route|
-|HULOP_NAVI_DB|String|db name for MongoDB|
-|SUPPORT_AGREEMENT|Bool|agreement is supported at initial use|
-|SUPPORT_QUESTION|Bool|question is supported at initial use|
+|ELEVATOR_WEIGHT|Number|weight for elavator route|300|
+|ESCALATOR_WEIGHT|Number|weight for escalator route|100|
+|STAIR_WEIGHT|Number|weight for stair route|300|
+|HULOP_NAVI_DB|String|db name for MongoDB|navi_db|
+|SUPPORT_AGREEMENT|Bool|agreement is supported at initial use|false|
+|SUPPORT_QUESTION|Bool|question is supported at initial use|false|
 
 # for Conversation
 |Key|Type|Description|
